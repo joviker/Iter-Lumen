@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roadmaps — Iter Lumen</title>
+    <meta name="description" content="Explore e desbloqueie trilhas de aprendizagem no Iter Lumen." />
+    <meta name="theme-color" content="#f0f2fa" />
+    <link rel="stylesheet" href="css/roadmap.css" />
+    <script src="js/roadmaps.js" defer></script>
+  </head>
+  <body class="roadmap-screen">
+      <!-- ==================================================
+       1. Cabeçalho
+       ================================================== -->
+    <header class="mapbar">
+      <!--LOGO-->
+      <a class="map-brand" href="./index.html" aria-label="Voltar à porta inicial">
+        <img src="images/Logov2.png" alt="Iter Lumen" width="80" height="70"/>
+      </a>
+      <!--CONTADOR DE PONTOS-->
+      <button class="points-counter" id="points-counter" type="button" aria-expanded="false" aria-controls="points-popover">
+        <span class="points-star" aria-hidden="true">✦</span><strong id="points-value">0</strong><span>pontos</span>
+      </button>
+    </header>
+
+      <!-- Descrição que ira aparecer apos clicar nos pontos no cabeçalho-->
+    <aside class="points-popover" id="points-popover" hidden>
+      <p class="micro-label">PONTOS DE HABILIDADE</p>
+      <h2>Progresso demonstrável.</h2>
+      <p>Conclua a orientação para receber três pontos. Depois, registre um marco real — exercício, projeto ou demonstração — para conquistar outro.</p>
+      <button class="quiet-action" id="register-milestone" type="button">+ Registrar marco concluído</button>
+    </aside>
+
+    <main class="map-content" id="map-content">
+      <!-- ==================================================
+       2. APRESENTAÇÃO DO MAPA
+       ================================================== -->
+      <header class="map-intro">
+        <p class="micro-label">SISTEMA DE NAVEGAÇÃO DO CONHECIMENTO</p>
+        <h1>Escolha uma direção.</h1>
+        <p>Abra uma constelação, entenda o próximo marco e use seus pontos para assumir uma habilidade.</p>
+      </header>
+      <!-- ==================================================
+       3. TRILHAS ROADMAPS  
+       ================================================== -->
+      <section class="skill-map" aria-label="Mapa de habilidades">
+        <!-- ORIENTAÇÕES DE COMO USAR A PLATAFORMA-->
+        <button class="start-node" type="button" data-node="start">
+          <span class="large-star" aria-hidden="true">✦</span><strong>Comece aqui</strong><small id="orientation-status">Orientação inicial</small>
+        </button>
+        <div class="main-trunk" aria-hidden="true"></div>
+
+        <div class="paths-grid">
+          <section class="skill-path">
+            <!-- TRILHA 01 - COMPETÊNCIAS TECNICAS-->
+            <button class="path-node" type="button" data-path="tech" aria-expanded="true"><span class="medium-star">✦</span><span><b>Competências técnicas</b><small>Construir e automatizar</small></span><i>−</i></button>
+            <div class="skill-list" data-skill-list="tech">
+              <button class="skill-node" type="button" data-skill="web"><span class="skill-star">✦</span><span><b>Desenvolvimento Web</b><small>HTML · CSS · JavaScript</small></span><i class="lock-state">⌁</i></button>
+              <button class="skill-node" type="button" data-skill="python"><span class="skill-star">✦</span><span><b>Python</b><small>Lógica · Automação · Back-end</small></span><i class="lock-state">⌁</i></button>
+              <button class="skill-node" type="button" data-skill="data"><span class="skill-star">✦</span><span><b>Dados & SQL</b><small>Modelagem · Consulta · Decisão</small></span><i class="lock-state">⌁</i></button>
+            </div>
+          </section>
+
+            <!-- TRILHA 02 - COMPETÊNCIAS HUMANAS-->
+          <section class="skill-path">
+            <button class="path-node" type="button" data-path="human" aria-expanded="false"><span class="medium-star">✦</span><span><b>Competências humanas</b><small>Pensar e coordenar</small></span><i>+</i></button>
+            <div class="skill-list" data-skill-list="human" hidden>
+              <button class="skill-node" type="button" data-skill="communication"><span class="skill-star">✦</span><span><b>Comunicação</b><small>Clareza · Escrita · Persuasão</small></span><i class="lock-state">⌁</i></button>
+              <button class="skill-node" type="button" data-skill="systems"><span class="skill-star">✦</span><span><b>Pensamento sistêmico</b><small>Relações · Incentivos · Efeitos</small></span><i class="lock-state">⌁</i></button>
+              <button class="skill-node" type="button" data-skill="career"><span class="skill-star">✦</span><span><b>Estratégia de carreira</b><small>Capital · Sinais · Oportunidades</small></span><i class="lock-state">⌁</i></button>
+            </div>
+          </section>
+
+            <!-- TRILHA 03 - RENDA DIGITAL-->
+          <section class="skill-path">
+            <button class="path-node" type="button" data-path="income" aria-expanded="false"><span class="medium-star">✦</span><span><b>Renda digital</b><small>Converter valor em autonomia</small></span><i>+</i></button>
+            <div class="skill-list" data-skill-list="income" hidden>
+              <button class="skill-node" type="button" data-skill="freelance"><span class="skill-star">✦</span><span><b>Serviços freelance</b><small>Problema · Oferta · Entrega</small></span><i class="lock-state">⌁</i></button>
+              <button class="skill-node" type="button" data-skill="content"><span class="skill-star">✦</span><span><b>Conteúdo</b><small>Confiança · Distribuição · Portfólio</small></span><i class="lock-state">⌁</i></button>
+              <button class="skill-node" type="button" data-skill="product"><span class="skill-star">✦</span><span><b>Produto digital</b><small>Demanda · Teste · Escala</small></span><i class="lock-state">⌁</i></button>
+            </div>
+          </section>
+        </div>
+      </section>
+      <!-- ==================================================
+       4. FORMULARIO/AVALIAÇÃO 
+       ================================================== -->
+      <section class="evaluation-card" aria-labelledby="evaluation-title">
+        <span aria-hidden="true">✦</span><div><p class="micro-label">AJUDE A CONSTRUIR O ITER LUMEN</p><h2 id="evaluation-title">Avalie o projeto.</h2><p>Conte o que foi claro, o que faltou e qual trilha seria mais útil para você.</p></div>
+        <button class="primary-action" type="button" data-action="evaluate">Abrir formulário</button>
+      </section>
+    </main>
+      <!-- ==================================================
+       5. PAINEL EM DETALHES JS
+       ================================================== -->
+    <div class="panel-backdrop" id="panel-backdrop" hidden></div>
+    <aside class="detail-panel" id="detail-panel" aria-hidden="true" aria-labelledby="panel-title">
+      <div class="panel-handle" aria-hidden="true"></div>
+      <header class="panel-header"><span id="panel-kicker">ITER LUMEN</span><button id="close-panel" type="button" aria-label="Fechar">×</button></header>
+      <div class="panel-scroll">
+        <p class="panel-number" id="panel-number">00</p><h2 id="panel-title"></h2><p class="panel-intro" id="panel-intro"></p>
+        <section class="panel-section"><h3 id="panel-why-title">Por que aprender</h3><p id="panel-why"></p></section>
+        <section class="panel-section"><h3>Marco para avançar</h3><ol id="panel-steps"></ol></section>
+        <section class="panel-section"><h3>Recursos selecionados</h3><div id="panel-resources"></div></section>
+        <div class="panel-actions" id="panel-actions"></div>
+      </div>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <footer class="map-footer"><span>ITER LUMEN</span><span>Conhecimento que transforma.</span></footer>
+  </body>
+</html>
